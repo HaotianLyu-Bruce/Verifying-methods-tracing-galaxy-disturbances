@@ -1,0 +1,21 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter and editors
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+
+# Large datasets: retain only their documentation
+data/re-made_images/*
+!data/re-made_images/README.md
+data/original_ssl_datasets/*
+!data/original_ssl_datasets/README.md
+
+# Temporary files
+*.log
+*.tmp
